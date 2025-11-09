@@ -1,0 +1,10 @@
+export abstract class DomainError extends Error {
+  constructor(
+    public readonly code: string,
+    message: string,
+    public readonly metadata?: Record<string, any>,
+  ) {
+    super(message);
+    this.name = new.target.name;
+  }
+}

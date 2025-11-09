@@ -1,0 +1,7 @@
+# Ignorar archivos de pruebas unitarias
+**/*.spec.ts
+**/*.test.ts
+
+# Ignorar carpeta de salida de compilación
+dist/
+build/
